@@ -1,0 +1,8 @@
+Card gate for tau-bench
+(c) 2026 Chris Owadally.
+
+You may download this code and run it to evaluate it. No other permission is given:
+not to redistribute it, not to publish changed versions of it, and not to use it in a
+product or a service. To ask for more, write to chris@craftingvocation.ai.
+
+This notice is provisional and will be replaced by a proper license.
